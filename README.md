@@ -1,4 +1,4 @@
-# 技术早读
+# 技术日刊
 
 北京时间 2026/12/29 23:15:10 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/)
 
@@ -56,7 +56,7 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 新版支持流式读取大型数据集，也加入了用语言引导机器人动作的能力。
 
-[回到顶部](#技术早读)
+[回到顶部](#技术日刊)
 
 <a id="weekly"></a>
 
@@ -104,7 +104,7 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 阮一峰整理的每周技术见闻、开源工具和学习资源。
 
-[回到顶部](#技术早读)
+[回到顶部](#技术日刊)
 
 <a id="git"></a>
 
@@ -152,7 +152,7 @@ We're rebuilding and open-sourcing the world’s software from scratch.
 
 The agent that grows with you
 
-[回到顶部](#技术早读)
+[回到顶部](#技术日刊)
 
 <a id="space"></a>
 
@@ -200,7 +200,7 @@ Edit one image from a prompt. Keep the look consistent.
 
 从视频生成带动作的三维网格，观察画面中的运动如何转成 3D 数据。
 
-[回到顶部](#技术早读)
+[回到顶部](#技术日刊)
 
 <a id="anth"></a>
 
@@ -248,7 +248,7 @@ Edit one image from a prompt. Keep the look consistent.
 
 
 
-[回到顶部](#技术早读)
+[回到顶部](#技术日刊)
 
 <a id="code"></a>
 
@@ -296,5 +296,5 @@ The titlebar tab strip no longer does work per tab for every other tab, so windo
 
 Remote MCP servers now share one connection across all your open directories instead of opening one per directory, which with many directories open added up to hundreds of connections. Set pool: false on a server to opt out.
 
-[回到顶部](#技术早读)
+[回到顶部](#技术日刊)
 
