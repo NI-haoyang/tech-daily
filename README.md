@@ -1,6 +1,6 @@
 # 技术日刊
 
-北京时间 2026/12/30 16:12:06 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/) · [订阅 RSS](https://ni-haoyang.github.io/tech-daily/rss.xml) · [六个分栏 OPML](https://ni-haoyang.github.io/tech-daily/subscriptions.opml)
+北京时间 2026/12/31 06:02:00 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/) · [订阅 RSS](https://ni-haoyang.github.io/tech-daily/rss.xml) · [六个分栏 OPML](https://ni-haoyang.github.io/tech-daily/subscriptions.opml)
 
 [LeRobot](#robot) · [阮一峰科技周刊](#weekly) · [GitHub Trending](#git) · [Hugging Face Spaces](#space) · [Anthropic Engineering](#anth) · [OpenCode](#code)
 
@@ -14,9 +14,9 @@
 
 从一张记录数学难题进展的方格图出发，讨论 AI 如何影响数学研究。
 
-**GitHub Trending**　**[agent-sprite-forge](<https://github.com/0x0funky/agent-sprite-forge>)**
+**GitHub Trending**　**[plugins](<https://github.com/cursor/plugins>)**
 
-Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+Cursor plugin specification and official plugins
 
 **Hugging Face Spaces**　**[Local LLM Leaderboard](<https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard>)**
 
@@ -34,7 +34,7 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 ## LeRobot
 
-采集于 2026/12/30 16:12:05
+采集于 2026/12/31 06:02:00
 
 **[如何读取超过 100 TB 的机器人数据？](<https://huggingface.co/blog/lerobot/streaming-dataloader>)**　2026-12-22
 
@@ -62,7 +62,7 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 ## 阮一峰科技周刊
 
-采集于 2026/12/30 16:12:05
+采集于 2026/12/31 06:02:00
 
 **[第 425 期 · 数学末日](<https://github.com/ruanyf/weekly/blob/master/docs/issue-425.md>)**　2026-12-25
 
@@ -110,47 +110,47 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 ## GitHub Trending
 
-采集于 2026/12/30 16:12:06
+采集于 2026/12/31 06:01:59
+
+**[plugins](<https://github.com/cursor/plugins>)**
+
+Cursor plugin specification and official plugins
 
 **[agent-sprite-forge](<https://github.com/0x0funky/agent-sprite-forge>)**
 
 Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 
-**[Horizon](<https://github.com/Thysrael/Horizon>)**
-
-聚合多个信息来源，再由 AI 筛选和整理新闻。可以从源码了解一个个人资讯聚合工具如何工作。
-
-**[agent-wechat](<https://github.com/thisnick/agent-wechat>)**
-
-Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端
-
-**[Raea](<https://github.com/shinyobjectz/raea>)**
-
-使用 React 和 TypeScript 描述图像、动画与三维内容，在本机 GPU 上渲染。
-
-**[RAGFlow](<https://github.com/infiniflow/ragflow>)**
-
-一个开源的检索增强生成项目。可以研究智能体如何从已有文档中找到回答问题所需的内容。
-
-**[Agent-Reach](<https://github.com/Panniantong/Agent-Reach>)**
-
-Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-
 **[skills](<https://github.com/mattpocock/skills>)**
 
 开发者公开的编程智能体技能集。可以从具体的 SKILL.md 学习如何把日常工程经验写成可复用的步骤。
+
+**[VoxCPM](<https://github.com/OpenBMB/VoxCPM>)**
+
+VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
 
 **[Impeccable](<https://github.com/pbakaus/impeccable>)**
 
 为编程助手提供设计规范和界面检查工具，帮助检查网页的布局、用色与易用性。
 
-**[everything](<https://github.com/HeyPuter/everything>)**
+**[RAGFlow](<https://github.com/infiniflow/ragflow>)**
 
-We're rebuilding and open-sourcing the world’s software from scratch.
+一个开源的检索增强生成项目。可以研究智能体如何从已有文档中找到回答问题所需的内容。
 
-**[hermes-agent](<https://github.com/NousResearch/hermes-agent>)**
+**[agent-wechat](<https://github.com/thisnick/agent-wechat>)**
 
-The agent that grows with you
+Paused. Updates: thisnick.me/updates
+
+**[marketingskills](<https://github.com/coreyhaines31/marketingskills>)**
+
+Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+
+**[MinerU](<https://github.com/opendatalab/MinerU>)**
+
+Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+
+**[firecrawl](<https://github.com/firecrawl/firecrawl>)**
+
+Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 [回到顶部](#技术日刊)
 
@@ -158,7 +158,7 @@ The agent that grows with you
 
 ## Hugging Face Spaces
 
-采集于 2026/12/30 16:12:05
+采集于 2026/12/31 06:02:00
 
 **[Local LLM Leaderboard](<https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard>)**
 
@@ -172,10 +172,6 @@ The agent that grows with you
 
 Which coding-agent harness should you use for your model?
 
-**[pi-H3 MysticXXX\_MMH3-V5](<https://huggingface.co/spaces/gabrielpor/pi-H3ROS>)**
-
-Minimax H3 Video in 2–4 Steps Without a VAE Decoder
-
 **[BFS Best Face Swap](<https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap>)**
 
 Head swap with the BFS LoRA on Qwen-Image-2.1 (+turbo)
@@ -184,17 +180,21 @@ Head swap with the BFS LoRA on Qwen-Image-2.1 (+turbo)
 
 Ultra-fast CPU TTS: 9 languages, cloning, word timestamps.
 
+**[TinyASR](<https://huggingface.co/spaces/mrfakename/tinyasr>)**
+
+Live speech to text in 70+ languages, in your browser
+
 **[QIE-2511 Rapid-AIO LoRAs Fast (Experimental)](<https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental>)**
 
 Demo of the Collection of Qwen Image Edit LoRAs
 
-**[Krea 2 Turbo Revamped: Image Editor](<https://huggingface.co/spaces/Zenx122/Krea2T-Revamped>)**
-
-Edit one image from a prompt. Keep the look consistent.
-
 **[Wan2.2 14B Fast Preview \[NEW\]](<https://huggingface.co/spaces/Tbill7787/wan2-2-i2v-v3jm>)**
 
 
+
+**[Krea 2 Turbo Revamped: Image Editor](<https://huggingface.co/spaces/Zenx122/Krea2T-Revamped>)**
+
+Edit one image from a prompt. Keep the look consistent.
 
 **[Telperion Capabilities Index](<https://huggingface.co/spaces/TelperionAI/capabilities-index>)**
 
@@ -206,7 +206,7 @@ Interactive AI capability &amp; memory index (v0.4-preview)
 
 ## Anthropic Engineering
 
-采集于 2026/12/30 16:12:05
+采集于 2026/12/31 06:02:00
 
 **[把消息 API 从 Python 迁移到 Rust](<https://www.anthropic.com/research/migrating-api-to-rust>)**　2026-11-25
 
@@ -254,7 +254,7 @@ Interactive AI capability &amp; memory index (v0.4-preview)
 
 ## OpenCode
 
-采集于 2026/12/30 16:12:04
+采集于 2026/12/31 06:01:59
 
 **[v2.7.0 · 在 Code Mode 里调用 OpenCode](<https://opencode.ai/changelog/v2.7.0>)**　2026-12-29
 
