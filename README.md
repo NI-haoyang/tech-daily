@@ -1,6 +1,6 @@
 # 技术日刊
 
-北京时间 2026/12/29 23:22:47 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/)
+北京时间 2026/12/30 10:47:04 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/)
 
 [LeRobot](#robot) · [阮一峰科技周刊](#weekly) · [GitHub Trending](#git) · [Hugging Face Spaces](#space) · [Anthropic Engineering](#anth) · [OpenCode](#code)
 
@@ -34,7 +34,7 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 ## LeRobot
 
-采集于 2026/12/29 23:22:47
+采集于 2026/12/30 10:47:04
 
 **[如何读取超过 100 TB 的机器人数据？](<https://huggingface.co/blog/lerobot/streaming-dataloader>)**　2026-12-22
 
@@ -62,7 +62,7 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 ## 阮一峰科技周刊
 
-采集于 2026/12/29 23:22:46
+采集于 2026/12/30 10:47:04
 
 **[第 425 期 · 数学末日](<https://github.com/ruanyf/weekly/blob/master/docs/issue-425.md>)**　2026-12-25
 
@@ -110,7 +110,7 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 ## GitHub Trending
 
-采集于 2026/12/29 23:22:47
+采集于 2026/12/30 10:47:04
 
 **[agent-sprite-forge](<https://github.com/0x0funky/agent-sprite-forge>)**
 
@@ -158,27 +158,27 @@ The agent that grows with you
 
 ## Hugging Face Spaces
 
-采集于 2026/12/29 23:22:47
+采集于 2026/12/30 10:47:04
 
 **[Local LLM Leaderboard](<https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard>)**
 
 比较本地大模型的量化版本与微调版本在智能体任务中的表现。
 
-**[Harness Leaderboard](<https://huggingface.co/spaces/harness-hub/harness-leaderboard>)**
-
-Which coding-agent harness should you use for your model?
-
 **[Wan2.2 14B Custom Lora,Fast Options, ZeroGPU cost, settings profiles](<https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora>)**
 
 
 
-**[BFS Best Face Swap](<https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap>)**
+**[Harness Leaderboard](<https://huggingface.co/spaces/harness-hub/harness-leaderboard>)**
 
-Head swap with the BFS LoRA on Qwen-Image-2.1 (+turbo)
+Which coding-agent harness should you use for your model?
 
 **[pi-H3 MysticXXX\_MMH3-V5](<https://huggingface.co/spaces/gabrielpor/pi-H3ROS>)**
 
 Minimax H3 Video in 2–4 Steps Without a VAE Decoder
+
+**[BFS Best Face Swap](<https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap>)**
+
+Head swap with the BFS LoRA on Qwen-Image-2.1 (+turbo)
 
 **[NeuTTS Mini 1](<https://huggingface.co/spaces/neuphonic/neutts-mini-1>)**
 
@@ -188,17 +188,17 @@ Ultra-fast CPU TTS: 9 languages, cloning, word timestamps.
 
 Demo of the Collection of Qwen Image Edit LoRAs
 
-**[The Smol Training Playbook](<https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook>)**
-
-The secrets to building world-class LLMs
-
 **[Krea 2 Turbo Revamped: Image Editor](<https://huggingface.co/spaces/Zenx122/Krea2T-Revamped>)**
 
 Edit one image from a prompt. Keep the look consistent.
 
-**[ActionMeshV2](<https://huggingface.co/spaces/facebook/ActionMeshV2>)**
+**[Wan2.2 14B Fast Preview \[NEW\]](<https://huggingface.co/spaces/Tbill7787/wan2-2-i2v-v3jm>)**
 
-从视频生成带动作的三维网格，观察画面中的运动如何转成 3D 数据。
+
+
+**[Telperion Capabilities Index](<https://huggingface.co/spaces/TelperionAI/capabilities-index>)**
+
+Interactive AI capability &amp; memory index (v0.4-preview)
 
 [回到顶部](#技术日刊)
 
@@ -206,7 +206,7 @@ Edit one image from a prompt. Keep the look consistent.
 
 ## Anthropic Engineering
 
-采集于 2026/12/29 23:22:47
+采集于 2026/12/30 10:47:04
 
 **[把消息 API 从 Python 迁移到 Rust](<https://www.anthropic.com/research/migrating-api-to-rust>)**　2026-11-25
 
@@ -254,7 +254,7 @@ Edit one image from a prompt. Keep the look consistent.
 
 ## OpenCode
 
-采集于 2026/12/29 23:22:46
+采集于 2026/12/30 10:47:04
 
 **[v2.7.0 · 在 Code Mode 里调用 OpenCode](<https://opencode.ai/changelog/v2.7.0>)**　2026-12-29
 
