@@ -83,25 +83,54 @@ function render(){
  el('endnote').textContent=more?'':note;status();
 }
 function detail(){
- let html='<h2 id="dtitle">来源与更新</h2><p>每次打开检查一次，短时间内优先使用 20 分钟内的结果。点刷新可重新拉取。点击下方来源可查看原站。</p>';
+ let html='<h2 id="dtitle">来源与更新</h2><p>每天早晚采集。点击来源可查看原站，右侧显示采集方式和最近成功时间。</p>';
  for(const s of keys){
  const f=feed[s],stamp=f.updated?new Date(f.updated).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}):EDITION;
- html+='<a class="summaryRow" href="'+SOURCES[s][2]+'" target="_blank" rel="noopener noreferrer"><b>'+logo(s)+name(s)+'</b><span class="meta">'+(busy?'检查中':(f.stale?(f.updated?'缓存 ':'精选 '):'同步 ')+stamp)+'</span></a>';
+ html+='<a class="summaryRow" href="'+SOURCES[s][2]+'" target="_blank" rel="noopener noreferrer"><b>'+logo(s)+name(s)+'</b><span class="meta">'+(f.method?esc(f.method)+'<br>':'')+(busy?'检查中':(f.stale?(f.updated?'缓存 ':'精选 '):'同步 ')+stamp)+'</span></a>';
  }
  html+='<p class="meta">时间为北京时间。若来源暂时不可用，将展示上次的内容或标有日期的精选。文章保留原文语言，部分条目带中文导读。书签和阅读进度保存在当前浏览器。</p><button class="secondary" data-restore="true">显示机械臂体验</button>';
  el('panel').innerHTML=html;
 }
+function subscriptions(){
+ const base='https://ni-haoyang.github.io/tech-daily/';
+ const channel=(id,label,path)=>'<div class="subrow"><a href="'+base+path+'" target="_blank" rel="noopener">'+(id?logo(id):'')+esc(label)+'</a><button data-copy="'+base+path+'" aria-label="复制'+esc(label)+'订阅地址">复制链接</button></div>';
+ el('panel').innerHTML='<h2 id="dtitle">订阅技术日刊</h2><p>复制链接，粘贴到 Folo 等阅读器的订阅栏。订阅全部动态，或只选感兴趣的栏目。</p>'+
+ channel('','全部动态','rss.xml')+'<div class="subhead">按栏目订阅</div>'+
+ keys.map(s=>channel(s,name(s),'feeds/'+s+'.xml')).join('')+
+ '<div class="subfoot"><a class="secondary" href="subscriptions.opml" download="技术日刊.opml">下载 OPML</a><span>一次导入六个栏目</span></div>'+
+ '<div id="copyResult" role="status"></div>';
+}
+async function copyFeed(button){
+ const url=button.dataset.copy, result=el('copyResult');
+ try{
+  await navigator.clipboard.writeText(url);
+  result.textContent='已复制，可粘贴到阅读器';
+  for(const b of el('panel').querySelectorAll('[data-copy]'))b.textContent=b===button?'已复制':'复制链接';
+ }catch{
+  result.innerHTML='请手动复制下方链接<input readonly aria-label="订阅地址">';
+  const input=result.querySelector('input');input.value=url;input.focus();input.select();
+ }
+}
 async function update(manual=false){
- if(busy)return;busy=true;status();
- const pending=fetch("feeds.json"+(manual?"?t="+Date.now():""),{cache:"no-store",signal:AbortSignal.timeout(16500)}).then(r=>r.json());
- await Promise.all(keys.map(async s=>{
-  try{const v=(await pending)[s]; const items=v.items.filter(x=>valid(x,s));
-   if(!items.length||v.source!==s||v.updated<feed[s].updated)throw Error();
-   feed[s]={items,stale:!!v.stale,updated:v.updated};save(s,feed[s]);
-  }catch{feed[s].stale=true}
- }));
- busy=false;render();if(el('details').open)detail();
- if(manual){const n=keys.filter(s=>!feed[s].stale).length;notice(n===6?'六个来源均已更新':n?'已同步 '+n+' 个来源，其余保留原内容':'未能连接来源，已保留原内容')}
+ if(busy)return;
+ busy=true;status();
+ for(const s of keys){
+  if(snapshot[s]?.updated>=feed[s].updated)feed[s]={...snapshot[s],stale:!!snapshot[s].stale||Date.now()-snapshot[s].updated>86400000};
+ }
+ render();
+ let data;
+ try{
+  const res=await fetch('feeds.json'+(manual?'?t='+Date.now():''),{cache:'no-store',signal:AbortSignal.timeout(16500)});
+  if(res.ok)data=await res.json();
+ }catch{}
+ for(const s of keys){
+  const v=data?.[s];
+  if(v?.source===s && Array.isArray(v.items)&&v.items.length&&v.items.every(x=>valid(x,s))&&v.updated>=feed[s].updated){
+   feed[s]={...v,stale:!!v.stale||Date.now()-v.updated>86400000};save(s,feed[s]);
+  }else if(!data)feed[s].stale=true;
+ }
+ busy=false;render();if(el('details').open&&!el('copyResult'))detail();
+ if(manual){const n=keys.filter(s=>!feed[s].stale).length;notice(n===6?'六个来源均已同步':n?'已同步 '+n+' 个来源，其余保留原内容':'已保留上次的内容')}
 }
 function go(t){
  selected=t;limit=12;el('search').value='';el('unread').checked=false;render();
@@ -111,7 +140,8 @@ function go(t){
 document.addEventListener('click',e=>{
  const b=e.target.closest('button,a');if(!b)return;
  const d=b.dataset;
- if(d.tab)go(d.tab);
+ if(d.copy)copyFeed(b);
+ else if(d.tab)go(d.tab);
  else if(d.reset)go('all');
  else if(d.save){toggleLater(map.get(d.save))}
  else if(d.read){setRead(map.get(d.read),!read.has(d.read));render()}
@@ -120,6 +150,7 @@ document.addEventListener('click',e=>{
  else if(d.restore){heroDismissed=false;save('guideHidden',false);el('details').close();go('all')}
 });
 el('spin').innerHTML=icon('refresh');el('refresh').onclick=()=>update(true);el('more').onclick=()=>{limit+=12;render()};
+el('subscribe').onclick=()=>{subscriptions();el('details').showModal();el('details').scrollTop=0};
 el('sync').onclick=()=>{detail();el('details').showModal()};el('close').innerHTML=icon('close');el('close').onclick=()=>el('details').close();
 el('details').onclick=e=>{if(e.target===el('details'))el('details').close()};
 el('unread').onchange=()=>{limit=12;render();window.scrollTo(0,0)};

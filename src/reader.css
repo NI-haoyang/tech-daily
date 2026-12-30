@@ -79,3 +79,29 @@ dialog::backdrop{background:#14213e55;backdrop-filter:blur(2px)}#close{position:
 }
 @media(max-width:400px){.search input::placeholder{font-size:.845rem}.search input:placeholder-shown{background:transparent}.feature .actions .inline{font-size:.82rem}.feature .primary{padding:0 11px}#total{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.syncbar{border-top:1px solid var(--line);margin-top:20px;padding-top:8px}
+#sync{margin:0;border:0;padding:10px 12px}
+#subscribe{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--brand);background:var(--blue);border-radius:10px;width:100%;font-weight:600;padding:10px;font-size:.92rem}
+#subscribe:hover,.subrow button:hover{background:#dfe8ff}
+#subscribe .ico{width:17px}
+.subrow,.subfoot{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.subrow{padding:7px 0;border-bottom:1px solid var(--line)}
+.subrow a{display:flex;align-items:center;gap:9px;font-weight:550;font-size:.96rem;min-height:38px}
+.subrow .logo{flex:none}
+.subrow button{color:var(--brand);font-size:.9rem;min-width:80px;border-radius:8px;padding:8px 9px;background:var(--hover)}
+#panel .subrow:first-of-type{background:var(--blue);padding:10px 12px;border-radius:12px;border:0;color:var(--brand)}
+#panel .subrow:first-of-type button{background:white}
+.subfoot,.subhead{color:var(--muted);font-size:.9rem;margin-top:18px}
+.subfoot{justify-content:flex-start;flex-wrap:wrap}
+#copyResult{color:var(--brand);font-size:.9rem;margin-top:10px}
+#copyResult input{width:100%;padding:7px;border:1px solid var(--line);border-radius:8px}
+@media(max-width:790px){
+ .syncbar{display:flex;align-items:center;justify-content:space-between;margin:8px 4% 6px;padding:0;border:0;gap:8px}
+ #sync{padding:4px 0;flex:1;gap:5px}
+ #subscribe{width:auto;font-size:.88rem;padding:6px 10px;gap:5px}
+}
+@media(max-width:440px){
+ .subrow a{font-size:.88rem;gap:6px}.subrow button{min-width:72px;padding:8px 4px}
+ #panel p{font-size:.93rem;margin-bottom:12px}.subrow{padding:4px 0}
+ .subfoot{font-size:.86rem}.subfoot a{padding:6px 10px}
+}

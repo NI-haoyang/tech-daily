@@ -20,8 +20,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Update and validate the reading list
+        env:
+          RSSHUB_BASE: ${{ vars.RSSHUB_BASE }}
         run: |
+          node --test sources.test.mjs
           node build.mjs
+          python3 verify.py
           node digest.mjs
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

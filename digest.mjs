@@ -9,7 +9,7 @@ const u=new URL(x.url);
 if(u.protocol!=='https:'||!['github.com','www.anthropic.com','huggingface.co','opencode.ai','www.ruanyifeng.com'].includes(u.hostname))throw Error('Unexpected URL');
 return '**['+safe(x.title)+'](<'+u.href+'>)**'+(x.date?'　'+safe(x.date):'')+'\n\n'+safe(x.body)+'\n\n';
 };
-let md='# 技术日刊\n\n北京时间 '+stamp(Math.max(...Object.values(feeds).map(v=>v.updated)))+' 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/)\n\n';
+let md='# 技术日刊\n\n北京时间 '+stamp(Math.max(...Object.values(feeds).map(v=>v.updated)))+' 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/) · [订阅 RSS](https://ni-haoyang.github.io/tech-daily/rss.xml) · [六个分栏 OPML](https://ni-haoyang.github.io/tech-daily/subscriptions.opml)\n\n';
 md+=entries.map(([s,n])=>'['+n+'](#'+s+')').join(' · ')+'\n\n## 六源速览\n\n';
 for(const [s,n] of entries)if(feeds[s]?.items.length)md+='**'+n+'**　'+link(feeds[s].items[0]);
 for(const [s,n] of entries){

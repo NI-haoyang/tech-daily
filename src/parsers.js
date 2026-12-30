@@ -9,7 +9,7 @@ function parsers(){
  const cat=/uncensored|\bnsfw\b|sex(y|ual)?\b|gambling|sports.bet|adult.only|nude|nudity|bikini|undress|erotic|phishing|red.team|offensive.security|malware|exploit kit|crypto.trading|casino|poker|博彩|色情|下注|脱衣|外挂|赌博|成人内容/i;
  const anchors=h=>h.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ').matchAll(/<a\b[^>]*?\bhref=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi);
  const field=(s,n)=>clean(s.match(new RegExp('<'+n+'\\b[^>]*>([\\s\\S]*?)<\\/'+n+'>','i'))?.[1]||'');
- const todate=s=>{let d=Date.parse(s);return Number.isFinite(d)?new Date(d).toISOString().slice(0,10):''};
+ const todate=s=>{let d=typeof s==='number'?s:Date.parse(s);return Number.isFinite(d)?new Date(d).toISOString().slice(0,10):''};
  const day=s=>{const a=[...s.matchAll(/\b(?:[A-Z][a-z]{2,8} \d{1,2}, \d{4}|\d{4}-\d\d-\d\d)\b/g)];return a.length?todate(a.at(-1)[0]):''};
  function unique(rows){
   const out=new Map();
@@ -20,6 +20,20 @@ function parsers(){
   return [...out.values()].slice(0,10);
  }
  return {
+  weeklyAtom:xml=>unique(Array.from(xml.matchAll(/<entry\b[^>]*>([\s\S]*?)<\/entry>/gi),([,entry])=>{
+   const link=entry.match(/<link\b[^>]*\bhref=["']https?:\/\/www\.ruanyifeng\.com\/blog\/(20\d\d\/\d\d\/weekly-issue-(\d+)\.html)["']/i);
+   const t=field(entry,'title').match(/科技爱好者周刊\s*[（(]第\s*(\d+)\s*期[)）]\s*[：:]\s*(.+)/);
+   if(!link||!t||link[2]!==t[1])return;
+   return item('weekly',t[1],t[2],field(entry,'summary'),todate(Date.parse(field(entry,'published'))+28800000),'','https://www.ruanyifeng.com/blog/'+link[1]);
+  })),
+  hub:(xml,source)=>unique(Array.from(xml.matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/gi),([,entry])=>{
+   const url=field(entry,'link');
+   const id=source==='git'?url.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/?$/)?.[1]:
+      url.match(/^https:\/\/www\.anthropic\.com\/(?:research|engineering)\/([\w-]+)\/?$/)?.[1];
+   if(!id)return;
+   const title=source==='git'?id.split('/')[1]:field(entry,'title');
+   if(title)return item(source,id,title,source==='git'?field(entry,'description'):'',todate(field(entry,'pubDate')),'',url);
+  })),
   weekly:txt=>[...txt.matchAll(/第\s*(\d+)\s*期[：:]\s*\[([^\]\n]+)\]\((?:\.\/)?docs\/issue-\d+\.md\)/g)].slice(0,10).map(([,id,name])=>item('weekly',id,clean(name),'阮一峰整理的每周技术见闻、开源工具和学习资源。')),
   weeklySite:h=>unique(Array.from(anchors(h),m=>{
    const u=m[1].match(/(?:^|\/)(20\d\d)\/(\d\d)\/weekly-issue-(\d+)\.html/);
