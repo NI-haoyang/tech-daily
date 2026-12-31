@@ -1,6 +1,6 @@
 # 技术日刊
 
-北京时间 2026/12/31 06:02:00 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/) · [订阅 RSS](https://ni-haoyang.github.io/tech-daily/rss.xml) · [六个分栏 OPML](https://ni-haoyang.github.io/tech-daily/subscriptions.opml)
+北京时间 2026/12/31 10:50:25 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/) · [订阅 RSS](https://ni-haoyang.github.io/tech-daily/rss.xml) · [六个分栏 OPML](https://ni-haoyang.github.io/tech-daily/subscriptions.opml)
 
 [LeRobot](#robot) · [阮一峰科技周刊](#weekly) · [GitHub Trending](#git) · [Hugging Face Spaces](#space) · [Anthropic Engineering](#anth) · [OpenCode](#code)
 
@@ -34,7 +34,7 @@ Cursor plugin specification and official plugins
 
 ## LeRobot
 
-采集于 2026/12/31 06:02:00
+采集于 2026/12/31 10:50:25
 
 **[如何读取超过 100 TB 的机器人数据？](<https://huggingface.co/blog/lerobot/streaming-dataloader>)**　2026-12-22
 
@@ -62,7 +62,7 @@ Cursor plugin specification and official plugins
 
 ## 阮一峰科技周刊
 
-采集于 2026/12/31 06:02:00
+采集于 2026/12/31 10:50:25
 
 **[第 425 期 · 数学末日](<https://github.com/ruanyf/weekly/blob/master/docs/issue-425.md>)**　2026-12-25
 
@@ -110,7 +110,7 @@ Cursor plugin specification and official plugins
 
 ## GitHub Trending
 
-采集于 2026/12/31 06:01:59
+采集于 2026/12/31 10:50:24
 
 **[plugins](<https://github.com/cursor/plugins>)**
 
@@ -158,7 +158,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 
 ## Hugging Face Spaces
 
-采集于 2026/12/31 06:02:00
+采集于 2026/12/31 10:50:25
 
 **[Local LLM Leaderboard](<https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard>)**
 
@@ -196,9 +196,9 @@ Demo of the Collection of Qwen Image Edit LoRAs
 
 Edit one image from a prompt. Keep the look consistent.
 
-**[Telperion Capabilities Index](<https://huggingface.co/spaces/TelperionAI/capabilities-index>)**
+**[The Smol Training Playbook](<https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook>)**
 
-Interactive AI capability &amp; memory index (v0.4-preview)
+The secrets to building world-class LLMs
 
 [回到顶部](#技术日刊)
 
@@ -206,7 +206,7 @@ Interactive AI capability &amp; memory index (v0.4-preview)
 
 ## Anthropic Engineering
 
-采集于 2026/12/31 06:02:00
+采集于 2026/12/31 10:50:25
 
 **[把消息 API 从 Python 迁移到 Rust](<https://www.anthropic.com/research/migrating-api-to-rust>)**　2026-11-25
 
@@ -254,7 +254,7 @@ Interactive AI capability &amp; memory index (v0.4-preview)
 
 ## OpenCode
 
-采集于 2026/12/31 06:01:59
+采集于 2026/12/31 10:50:24
 
 **[v2.7.0 · 在 Code Mode 里调用 OpenCode](<https://opencode.ai/changelog/v2.7.0>)**　2026-12-29
 
