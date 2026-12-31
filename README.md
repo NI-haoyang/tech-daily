@@ -1,6 +1,6 @@
 # 技术日刊
 
-北京时间 2026/12/31 10:50:25 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/) · [订阅 RSS](https://ni-haoyang.github.io/tech-daily/rss.xml) · [六个分栏 OPML](https://ni-haoyang.github.io/tech-daily/subscriptions.opml)
+北京时间 2027/1/1 01:57:42 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/) · [订阅 RSS](https://ni-haoyang.github.io/tech-daily/rss.xml) · [六个分栏 OPML](https://ni-haoyang.github.io/tech-daily/subscriptions.opml)
 
 [LeRobot](#robot) · [阮一峰科技周刊](#weekly) · [GitHub Trending](#git) · [Hugging Face Spaces](#space) · [Anthropic Engineering](#anth) · [OpenCode](#code)
 
@@ -14,9 +14,9 @@
 
 从一张记录数学难题进展的方格图出发，讨论 AI 如何影响数学研究。
 
-**GitHub Trending**　**[plugins](<https://github.com/cursor/plugins>)**
+**GitHub Trending**　**[agent-sprite-forge](<https://github.com/0x0funky/agent-sprite-forge>)**
 
-Cursor plugin specification and official plugins
+Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 
 **Hugging Face Spaces**　**[Local LLM Leaderboard](<https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard>)**
 
@@ -34,7 +34,7 @@ Cursor plugin specification and official plugins
 
 ## LeRobot
 
-采集于 2026/12/31 10:50:25
+采集于 2027/1/1 01:57:42
 
 **[如何读取超过 100 TB 的机器人数据？](<https://huggingface.co/blog/lerobot/streaming-dataloader>)**　2026-12-22
 
@@ -62,7 +62,7 @@ Cursor plugin specification and official plugins
 
 ## 阮一峰科技周刊
 
-采集于 2026/12/31 10:50:25
+采集于 2027/1/1 01:57:42
 
 **[第 425 期 · 数学末日](<https://github.com/ruanyf/weekly/blob/master/docs/issue-425.md>)**　2026-12-25
 
@@ -110,11 +110,7 @@ Cursor plugin specification and official plugins
 
 ## GitHub Trending
 
-采集于 2026/12/31 10:50:24
-
-**[plugins](<https://github.com/cursor/plugins>)**
-
-Cursor plugin specification and official plugins
+采集于 2027/1/1 01:57:42
 
 **[agent-sprite-forge](<https://github.com/0x0funky/agent-sprite-forge>)**
 
@@ -124,33 +120,37 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 开发者公开的编程智能体技能集。可以从具体的 SKILL.md 学习如何把日常工程经验写成可复用的步骤。
 
-**[VoxCPM](<https://github.com/OpenBMB/VoxCPM>)**
+**[shannon](<https://github.com/KeygraphHQ/shannon>)**
 
-VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
-
-**[Impeccable](<https://github.com/pbakaus/impeccable>)**
-
-为编程助手提供设计规范和界面检查工具，帮助检查网页的布局、用色与易用性。
-
-**[RAGFlow](<https://github.com/infiniflow/ragflow>)**
-
-一个开源的检索增强生成项目。可以研究智能体如何从已有文档中找到回答问题所需的内容。
-
-**[agent-wechat](<https://github.com/thisnick/agent-wechat>)**
-
-Paused. Updates: thisnick.me/updates
-
-**[marketingskills](<https://github.com/coreyhaines31/marketingskills>)**
-
-Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
 
 **[MinerU](<https://github.com/opendatalab/MinerU>)**
 
 Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 
+**[maigret](<https://github.com/soxoj/maigret>)**
+
+🕵️‍♂️ Collect a dossier on a person by username from 30K websites
+
 **[firecrawl](<https://github.com/firecrawl/firecrawl>)**
 
 Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+
+**[Raea](<https://github.com/shinyobjectz/raea>)**
+
+使用 React 和 TypeScript 描述图像、动画与三维内容，在本机 GPU 上渲染。
+
+**[hatchet](<https://github.com/hatchet-dev/hatchet>)**
+
+🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+
+**[deer-flow](<https://github.com/bytedance/deer-flow>)**
+
+An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to
+
+**[nv-uefi-unlocker](<https://github.com/physicsdolphin/nv-uefi-unlocker>)**
+
+UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Ve
 
 [回到顶部](#技术日刊)
 
@@ -158,7 +158,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 
 ## Hugging Face Spaces
 
-采集于 2026/12/31 10:50:25
+采集于 2027/1/1 01:57:42
 
 **[Local LLM Leaderboard](<https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard>)**
 
@@ -168,25 +168,21 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 
 
 
-**[Harness Leaderboard](<https://huggingface.co/spaces/harness-hub/harness-leaderboard>)**
-
-Which coding-agent harness should you use for your model?
-
 **[BFS Best Face Swap](<https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap>)**
 
 Head swap with the BFS LoRA on Qwen-Image-2.1 (+turbo)
 
-**[NeuTTS Mini 1](<https://huggingface.co/spaces/neuphonic/neutts-mini-1>)**
+**[Harness Leaderboard](<https://huggingface.co/spaces/harness-hub/harness-leaderboard>)**
 
-Ultra-fast CPU TTS: 9 languages, cloning, word timestamps.
+Which coding-agent harness should you use for your model?
 
 **[TinyASR](<https://huggingface.co/spaces/mrfakename/tinyasr>)**
 
 Live speech to text in 70+ languages, in your browser
 
-**[QIE-2511 Rapid-AIO LoRAs Fast (Experimental)](<https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental>)**
+**[NeuTTS Mini 1](<https://huggingface.co/spaces/neuphonic/neutts-mini-1>)**
 
-Demo of the Collection of Qwen Image Edit LoRAs
+Ultra-fast CPU TTS: 9 languages, cloning, word timestamps.
 
 **[Wan2.2 14B Fast Preview \[NEW\]](<https://huggingface.co/spaces/Tbill7787/wan2-2-i2v-v3jm>)**
 
@@ -196,9 +192,13 @@ Demo of the Collection of Qwen Image Edit LoRAs
 
 Edit one image from a prompt. Keep the look consistent.
 
-**[The Smol Training Playbook](<https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook>)**
+**[QIE-2511 Rapid-AIO LoRAs Fast (Experimental)](<https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental>)**
 
-The secrets to building world-class LLMs
+Demo of the Collection of Qwen Image Edit LoRAs
+
+**[Viggle Turbo for Qwen-Image-2.1](<https://huggingface.co/spaces/Viggle/Qwen-Image-2.1-viggle-turbo>)**
+
+6-step Qwen-Image-2.1, T2I + editing, vs-base comparison
 
 [回到顶部](#技术日刊)
 
@@ -206,7 +206,7 @@ The secrets to building world-class LLMs
 
 ## Anthropic Engineering
 
-采集于 2026/12/31 10:50:25
+采集于 2027/1/1 01:57:42
 
 **[把消息 API 从 Python 迁移到 Rust](<https://www.anthropic.com/research/migrating-api-to-rust>)**　2026-11-25
 
@@ -254,7 +254,7 @@ The secrets to building world-class LLMs
 
 ## OpenCode
 
-采集于 2026/12/31 10:50:24
+采集于 2027/1/1 01:57:42
 
 **[v2.7.0 · 在 Code Mode 里调用 OpenCode](<https://opencode.ai/changelog/v2.7.0>)**　2026-12-29
 
