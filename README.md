@@ -1,6 +1,6 @@
 # 技术日刊
 
-北京时间 2027/1/1 10:51:55 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/) · [订阅 RSS](https://ni-haoyang.github.io/tech-daily/rss.xml) · [六个分栏 OPML](https://ni-haoyang.github.io/tech-daily/subscriptions.opml)
+北京时间 2027/1/2 02:19:09 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/) · [订阅 RSS](https://ni-haoyang.github.io/tech-daily/rss.xml) · [六个分栏 OPML](https://ni-haoyang.github.io/tech-daily/subscriptions.opml)
 
 [LeRobot](#robot) · [阮一峰科技周刊](#weekly) · [GitHub Trending](#git) · [Hugging Face Spaces](#space) · [Anthropic Engineering](#anth) · [OpenCode](#code)
 
@@ -14,9 +14,9 @@
 
 从一张记录数学难题进展的方格图出发，讨论 AI 如何影响数学研究。
 
-**GitHub Trending**　**[agent-sprite-forge](<https://github.com/0x0funky/agent-sprite-forge>)**
+**GitHub Trending**　**[nv-uefi-unlocker](<https://github.com/physicsdolphin/nv-uefi-unlocker>)**
 
-Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Ve
 
 **Hugging Face Spaces**　**[Local LLM Leaderboard](<https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard>)**
 
@@ -34,7 +34,7 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 ## LeRobot
 
-采集于 2027/1/1 10:51:55
+采集于 2027/1/2 02:19:08
 
 **[如何读取超过 100 TB 的机器人数据？](<https://huggingface.co/blog/lerobot/streaming-dataloader>)**　2026-12-22
 
@@ -62,7 +62,7 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 ## 阮一峰科技周刊
 
-采集于 2027/1/1 10:51:55
+采集于 2027/1/2 02:19:08
 
 **[第 425 期 · 数学末日](<https://github.com/ruanyf/weekly/blob/master/docs/issue-425.md>)**　2026-12-25
 
@@ -110,47 +110,47 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 ## GitHub Trending
 
-采集于 2027/1/1 10:51:55
+采集于 2027/1/2 02:19:09
 
-**[agent-sprite-forge](<https://github.com/0x0funky/agent-sprite-forge>)**
+**[nv-uefi-unlocker](<https://github.com/physicsdolphin/nv-uefi-unlocker>)**
 
-Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Ve
 
 **[skills](<https://github.com/mattpocock/skills>)**
 
 开发者公开的编程智能体技能集。可以从具体的 SKILL.md 学习如何把日常工程经验写成可复用的步骤。
 
+**[firecrawl](<https://github.com/firecrawl/firecrawl>)**
+
+Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+
+**[motty](<https://github.com/t8y2/motty>)**
+
+SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
+
+**[llmfit](<https://github.com/AlexsJones/llmfit>)**
+
+Hundreds of models &amp; providers. One command to find what runs on your hardware.
+
+**[MiniCPM-o](<https://github.com/OpenBMB/MiniCPM-o>)**
+
+See, listen, and speak while thinking and acting.
+
 **[shannon](<https://github.com/KeygraphHQ/shannon>)**
 
 Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
-
-**[MinerU](<https://github.com/opendatalab/MinerU>)**
-
-Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 
 **[maigret](<https://github.com/soxoj/maigret>)**
 
 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 
-**[firecrawl](<https://github.com/firecrawl/firecrawl>)**
+**[osv-scanner](<https://github.com/google/osv-scanner>)**
 
-Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+Vulnerability scanner written in Go which uses the data provided by https://osv.dev
 
-**[Raea](<https://github.com/shinyobjectz/raea>)**
+**[ladybird](<https://github.com/LadybirdBrowser/ladybird>)**
 
-使用 React 和 TypeScript 描述图像、动画与三维内容，在本机 GPU 上渲染。
-
-**[hatchet](<https://github.com/hatchet-dev/hatchet>)**
-
-🪓 An orchestration engine for background tasks, AI agents, and durable workflows
-
-**[deer-flow](<https://github.com/bytedance/deer-flow>)**
-
-An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to
-
-**[nv-uefi-unlocker](<https://github.com/physicsdolphin/nv-uefi-unlocker>)**
-
-UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Ve
+Truly independent web browser
 
 [回到顶部](#技术日刊)
 
@@ -158,7 +158,7 @@ UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux H
 
 ## Hugging Face Spaces
 
-采集于 2027/1/1 10:51:55
+采集于 2027/1/2 02:19:08
 
 **[Local LLM Leaderboard](<https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard>)**
 
@@ -172,21 +172,17 @@ UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux H
 
 Head swap with the BFS LoRA on Qwen-Image-2.1 (+turbo)
 
-**[Harness Leaderboard](<https://huggingface.co/spaces/harness-hub/harness-leaderboard>)**
-
-Which coding-agent harness should you use for your model?
-
 **[TinyASR](<https://huggingface.co/spaces/mrfakename/tinyasr>)**
 
 Live speech to text in 70+ languages, in your browser
 
+**[Harness Leaderboard](<https://huggingface.co/spaces/harness-hub/harness-leaderboard>)**
+
+Which coding-agent harness should you use for your model?
+
 **[NeuTTS Mini 1](<https://huggingface.co/spaces/neuphonic/neutts-mini-1>)**
 
 Ultra-fast CPU TTS: 9 languages, cloning, word timestamps.
-
-**[QIE-2511 Rapid-AIO LoRAs Fast (Experimental)](<https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental>)**
-
-Demo of the Collection of Qwen Image Edit LoRAs
 
 **[Wan2.2 14B Fast Preview \[NEW\]](<https://huggingface.co/spaces/Tbill7787/wan2-2-i2v-v3jm>)**
 
@@ -195,6 +191,10 @@ Demo of the Collection of Qwen Image Edit LoRAs
 **[Krea 2 Turbo Revamped: Image Editor](<https://huggingface.co/spaces/Zenx122/Krea2T-Revamped>)**
 
 Edit one image from a prompt. Keep the look consistent.
+
+**[QIE-2511 Rapid-AIO LoRAs Fast (Experimental)](<https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental>)**
+
+Demo of the Collection of Qwen Image Edit LoRAs
 
 **[Viggle Turbo for Qwen-Image-2.1](<https://huggingface.co/spaces/Viggle/Qwen-Image-2.1-viggle-turbo>)**
 
@@ -206,7 +206,7 @@ Edit one image from a prompt. Keep the look consistent.
 
 ## Anthropic Engineering
 
-采集于 2027/1/1 10:51:55
+采集于 2027/1/2 02:19:08
 
 **[把消息 API 从 Python 迁移到 Rust](<https://www.anthropic.com/research/migrating-api-to-rust>)**　2026-11-25
 
@@ -254,7 +254,7 @@ Edit one image from a prompt. Keep the look consistent.
 
 ## OpenCode
 
-采集于 2027/1/1 10:51:55
+采集于 2027/1/2 02:19:08
 
 **[v2.7.0 · 在 Code Mode 里调用 OpenCode](<https://opencode.ai/changelog/v2.7.0>)**　2026-12-29
 
