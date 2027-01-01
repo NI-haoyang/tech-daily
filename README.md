@@ -1,6 +1,6 @@
 # 技术日刊
 
-北京时间 2027/1/1 01:57:42 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/) · [订阅 RSS](https://ni-haoyang.github.io/tech-daily/rss.xml) · [六个分栏 OPML](https://ni-haoyang.github.io/tech-daily/subscriptions.opml)
+北京时间 2027/1/1 10:51:55 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/) · [订阅 RSS](https://ni-haoyang.github.io/tech-daily/rss.xml) · [六个分栏 OPML](https://ni-haoyang.github.io/tech-daily/subscriptions.opml)
 
 [LeRobot](#robot) · [阮一峰科技周刊](#weekly) · [GitHub Trending](#git) · [Hugging Face Spaces](#space) · [Anthropic Engineering](#anth) · [OpenCode](#code)
 
@@ -34,7 +34,7 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 ## LeRobot
 
-采集于 2027/1/1 01:57:42
+采集于 2027/1/1 10:51:55
 
 **[如何读取超过 100 TB 的机器人数据？](<https://huggingface.co/blog/lerobot/streaming-dataloader>)**　2026-12-22
 
@@ -62,7 +62,7 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 ## 阮一峰科技周刊
 
-采集于 2027/1/1 01:57:42
+采集于 2027/1/1 10:51:55
 
 **[第 425 期 · 数学末日](<https://github.com/ruanyf/weekly/blob/master/docs/issue-425.md>)**　2026-12-25
 
@@ -110,7 +110,7 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 ## GitHub Trending
 
-采集于 2027/1/1 01:57:42
+采集于 2027/1/1 10:51:55
 
 **[agent-sprite-forge](<https://github.com/0x0funky/agent-sprite-forge>)**
 
@@ -158,7 +158,7 @@ UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux H
 
 ## Hugging Face Spaces
 
-采集于 2027/1/1 01:57:42
+采集于 2027/1/1 10:51:55
 
 **[Local LLM Leaderboard](<https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard>)**
 
@@ -184,6 +184,10 @@ Live speech to text in 70+ languages, in your browser
 
 Ultra-fast CPU TTS: 9 languages, cloning, word timestamps.
 
+**[QIE-2511 Rapid-AIO LoRAs Fast (Experimental)](<https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental>)**
+
+Demo of the Collection of Qwen Image Edit LoRAs
+
 **[Wan2.2 14B Fast Preview \[NEW\]](<https://huggingface.co/spaces/Tbill7787/wan2-2-i2v-v3jm>)**
 
 
@@ -191,10 +195,6 @@ Ultra-fast CPU TTS: 9 languages, cloning, word timestamps.
 **[Krea 2 Turbo Revamped: Image Editor](<https://huggingface.co/spaces/Zenx122/Krea2T-Revamped>)**
 
 Edit one image from a prompt. Keep the look consistent.
-
-**[QIE-2511 Rapid-AIO LoRAs Fast (Experimental)](<https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental>)**
-
-Demo of the Collection of Qwen Image Edit LoRAs
 
 **[Viggle Turbo for Qwen-Image-2.1](<https://huggingface.co/spaces/Viggle/Qwen-Image-2.1-viggle-turbo>)**
 
@@ -206,7 +206,7 @@ Demo of the Collection of Qwen Image Edit LoRAs
 
 ## Anthropic Engineering
 
-采集于 2027/1/1 01:57:42
+采集于 2027/1/1 10:51:55
 
 **[把消息 API 从 Python 迁移到 Rust](<https://www.anthropic.com/research/migrating-api-to-rust>)**　2026-11-25
 
@@ -254,7 +254,7 @@ Demo of the Collection of Qwen Image Edit LoRAs
 
 ## OpenCode
 
-采集于 2027/1/1 01:57:42
+采集于 2027/1/1 10:51:55
 
 **[v2.7.0 · 在 Code Mode 里调用 OpenCode](<https://opencode.ai/changelog/v2.7.0>)**　2026-12-29
 
