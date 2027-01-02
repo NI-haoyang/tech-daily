@@ -1,6 +1,6 @@
 # 技术日刊
 
-北京时间 2027/1/2 02:19:09 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/) · [订阅 RSS](https://ni-haoyang.github.io/tech-daily/rss.xml) · [六个分栏 OPML](https://ni-haoyang.github.io/tech-daily/subscriptions.opml)
+北京时间 2027/1/2 10:44:35 更新 · 每天早晚检查更新 · [打开网页版](https://ni-haoyang.github.io/tech-daily/) · [订阅 RSS](https://ni-haoyang.github.io/tech-daily/rss.xml) · [六个分栏 OPML](https://ni-haoyang.github.io/tech-daily/subscriptions.opml)
 
 [LeRobot](#robot) · [阮一峰科技周刊](#weekly) · [GitHub Trending](#git) · [Hugging Face Spaces](#space) · [Anthropic Engineering](#anth) · [OpenCode](#code)
 
@@ -34,7 +34,7 @@ UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux H
 
 ## LeRobot
 
-采集于 2027/1/2 02:19:08
+采集于 2027/1/2 10:44:35
 
 **[如何读取超过 100 TB 的机器人数据？](<https://huggingface.co/blog/lerobot/streaming-dataloader>)**　2026-12-22
 
@@ -62,7 +62,7 @@ UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux H
 
 ## 阮一峰科技周刊
 
-采集于 2027/1/2 02:19:08
+采集于 2027/1/2 10:44:35
 
 **[第 425 期 · 数学末日](<https://github.com/ruanyf/weekly/blob/master/docs/issue-425.md>)**　2026-12-25
 
@@ -110,7 +110,7 @@ UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux H
 
 ## GitHub Trending
 
-采集于 2027/1/2 02:19:09
+采集于 2027/1/2 10:44:35
 
 **[nv-uefi-unlocker](<https://github.com/physicsdolphin/nv-uefi-unlocker>)**
 
@@ -158,7 +158,7 @@ Truly independent web browser
 
 ## Hugging Face Spaces
 
-采集于 2027/1/2 02:19:08
+采集于 2027/1/2 10:44:35
 
 **[Local LLM Leaderboard](<https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard>)**
 
@@ -206,7 +206,7 @@ Demo of the Collection of Qwen Image Edit LoRAs
 
 ## Anthropic Engineering
 
-采集于 2027/1/2 02:19:08
+采集于 2027/1/2 10:44:35
 
 **[把消息 API 从 Python 迁移到 Rust](<https://www.anthropic.com/research/migrating-api-to-rust>)**　2026-11-25
 
@@ -254,7 +254,7 @@ Demo of the Collection of Qwen Image Edit LoRAs
 
 ## OpenCode
 
-采集于 2027/1/2 02:19:08
+采集于 2027/1/2 10:44:35
 
 **[v2.7.0 · 在 Code Mode 里调用 OpenCode](<https://opencode.ai/changelog/v2.7.0>)**　2026-12-29
 
